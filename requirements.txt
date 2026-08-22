@@ -1,0 +1,15 @@
+# Core - required
+pygame>=2.5.0
+
+# Adaptive AI - optional but recommended.  Without it the opponent falls
+# back to a simple Markov predictor (see README section 9).
+scikit-learn>=1.3.0
+
+# Motion control - optional but recommended (the game runs without them,
+# using the keyboard fallback)
+opencv-python>=4.8.0
+mediapipe>=0.10.9
+numpy>=1.24,<2.0
+
+# Future Arduino UNO Q glove support (not used yet)
+# pyserial>=3.5

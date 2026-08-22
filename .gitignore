@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# MediaPipe pose model, fetched with `python download_model.py`
+mirror_match/assets/models/*.task
+
+# What the AI learned about the local player (personal, machine-specific)
+mirror_match/assets/models/*.joblib
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
